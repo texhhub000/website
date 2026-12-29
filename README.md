@@ -11,14 +11,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). No third-party keys are needed for the demo.
 
-## Included flows
+## Included static-preview flows
 
 - Search demo jobs by title, skill, company, location, job type, category, and minimum salary.
 - Open job details, save roles, and submit applications.
 - Use the employer demo to publish a job and view recent applications.
 - Update demo applications through Applied, Shortlisted, Interview, and Rejected states.
 - Use the admin demo to inspect sample marketplace metrics and review example submissions.
-- Demo jobs and applications created through the API are stored in `.data/portal-store.json` on the local server. Saved jobs and the demo candidate name are stored in the browser.
+- Saved jobs and the demo candidate name are stored in the browser. GitHub Pages hosts the frontend-only preview; server-side persistence is intentionally unavailable in this deployment.
 
 The demo portals are not an authentication system. Their sample dashboards and metrics are illustrative; there is no production identity, authorization, moderation, or payment service behind them.
 
